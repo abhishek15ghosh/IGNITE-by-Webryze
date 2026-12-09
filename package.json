@@ -1,0 +1,16 @@
+{
+  "name": "ignite-by-webryze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A cinematic interactive candle study by WEBRYZE.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs --dist",
+    "test": "node --test"
+  }
+}
